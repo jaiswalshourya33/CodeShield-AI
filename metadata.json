@@ -1,0 +1,6 @@
+{
+  "name": "CodeShield AI",
+  "description": "AI-powered code security scanner and vulnerability analysis platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
